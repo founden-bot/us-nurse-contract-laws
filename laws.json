@@ -1,0 +1,758 @@
+{
+  "name": "US laws on nurse contracts that ask for money back",
+  "read_on": "2026-12-24",
+  "license": "CC BY 4.0",
+  "source": "https://nursingjobs.now/breaking-a-nursing-contract",
+  "laws": [
+    {
+      "id": "green-card-costs",
+      "state_code": "US",
+      "state": "United States",
+      "citation": "20 CFR 656.12(b)",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "other"
+      ],
+      "employers_covered": [],
+      "visas_covered": [
+        "green-card"
+      ],
+      "contracts_signed_from": null,
+      "in_force": "2007-07-16",
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Is the sum free of any cost of your green card case, the employer's lawyer included?"
+      ],
+      "plain_words": "Your employer may not make you pay for the labor certification step of your green card, or for its lawyer. The Labor Department says this holds for nurses too. It does not cover the visa fee, the NCLEX or your flight.",
+      "statute_words": "An employer must not seek or receive payment of any kind for any activity related to obtaining permanent labor certification, including payment of the employer's attorneys' fees",
+      "remedy": null,
+      "source_url": "https://www.ecfr.gov/current/title-20/section-656.12",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract"
+    },
+    {
+      "id": "h1b-penalty",
+      "state_code": "US",
+      "state": "United States",
+      "citation": "20 CFR 655.731(c)(10)(i)",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "other"
+      ],
+      "employers_covered": [],
+      "visas_covered": [
+        "h1b"
+      ],
+      "contracts_signed_from": null,
+      "in_force": "2001-01-19",
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Does the sum go down as you work longer?",
+        "Is the sum close to what your leaving really costs them?",
+        "Is the sum free of H-1B filing fees and of the employer's own lawyer?"
+      ],
+      "plain_words": "On an H-1B, your employer may ask for a fair estimate of its loss, but never for a penalty. State law decides which of the two a sum is.",
+      "statute_words": "The employer is not permitted to require (directly or indirectly) that the nonimmigrant pay a penalty for ceasing employment with the employer prior to an agreed date.",
+      "remedy": null,
+      "source_url": "https://www.ecfr.gov/current/title-20/section-655.731",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract"
+    },
+    {
+      "id": "ca-hospital-training",
+      "state_code": "CA",
+      "state": "California",
+      "citation": "California Labor Code section 2802.1",
+      "sums_covered": [
+        "training"
+      ],
+      "employers_covered": [
+        "hospital"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "2021-01-01",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [
+        "Was the training fully your own choice, and not an orientation, a residency or a course the hospital gave or required?"
+      ],
+      "plain_words": "A general hospital in California must pay for the training it gives or requires of a nurse at the bedside, residencies and orientation included. Your license is yours to pay.",
+      "statute_words": "Section 2802 applies to any expense or cost of any employer-provided or employer-required educational program or training for an employee providing direct patient care",
+      "remedy": "A nurse who wins in court also gets their lawyer's fees.",
+      "source_url": "https://california.public.law/codes/labor_code_section_2802.1",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/california"
+    },
+    {
+      "id": "ca-fee",
+      "state_code": "CA",
+      "state": "California",
+      "citation": "California Business and Professions Code section 16608",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "other"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "2027-01-01",
+      "in_force": "2027-01-01",
+      "effect": "may not be asked",
+      "conditions": [],
+      "plain_words": "A California employer may not charge you a fee for leaving. The law names quit fees, retraining fees, visa costs and lost profit. A state-approved apprenticeship is the exception.",
+      "statute_words": "it shall be unlawful to include in any employment contract, or to require a worker to execute as a condition of employment [...] a contract term that [...] Imposes any penalty, fee, or cost on a worker if the worker's employment or work relationship with a specific employer terminates.",
+      "remedy": "A court can award your losses or $5,000, whichever is more, and your lawyer's fees.",
+      "source_url": "https://california.public.law/codes/business_and_professions_code_section_16608",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/california"
+    },
+    {
+      "id": "ca-bonus",
+      "state_code": "CA",
+      "state": "California",
+      "citation": "California Business and Professions Code section 16608",
+      "sums_covered": [
+        "sign-on",
+        "retention",
+        "relocation"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "2027-01-01",
+      "in_force": "2027-01-01",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [
+        "They let you go without misconduct on your side, so nothing may be asked back.",
+        "Does the sum go down in step with the time you worked?",
+        "Is the time you must stay two years or less?",
+        "Is the sum free of interest?",
+        "Is the promise to pay it back in a paper of its own, apart from your job contract?",
+        "Did they tell you that you could ask a lawyer, and give you five business days or more before you signed?",
+        "Could you choose to get the bonus at the end instead, with nothing to pay back?"
+      ],
+      "plain_words": "A California employer may ask a bonus back only if it meets every one of these points. A bonus paid from a government grant follows the grant's own terms.",
+      "statute_words": "Any repayment obligation for early separation from employment is not subject to interest accrual and is prorated based on the remaining term of any retention period, which shall not exceed two years from the receipt of payment.",
+      "remedy": "A court can award your losses or $5,000, whichever is more, and your lawyer's fees.",
+      "source_url": "https://california.public.law/codes/business_and_professions_code_section_16608",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/california"
+    },
+    {
+      "id": "ca-tuition",
+      "state_code": "CA",
+      "state": "California",
+      "citation": "California Business and Professions Code section 16608",
+      "sums_covered": [
+        "tuition"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "2027-01-01",
+      "in_force": "2027-01-01",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [
+        "They let you go without misconduct on your side, so nothing may be asked back.",
+        "Does the sum go down in step with the time you worked?",
+        "Did the paper name the amount before you agreed?",
+        "Is the promise to pay it back in a paper of its own, apart from your job contract?",
+        "Was it a degree at an accredited school, and not something your job required?",
+        "Is the amount no more than what the employer paid the school?",
+        "Is the paper free of any term that makes the sum due faster because you leave?"
+      ],
+      "plain_words": "A California employer may ask school costs back only for a degree your job did not require, and only if it meets every one of these points. A government loan repayment program follows its own terms.",
+      "statute_words": "The contract provides for a prorated repayment amount during any required employment period that is proportional to the total repayment amount and the length of the required employment period",
+      "remedy": "A court can award your losses or $5,000, whichever is more, and your lawyer's fees.",
+      "source_url": "https://california.public.law/codes/business_and_professions_code_section_16608",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/california"
+    },
+    {
+      "id": "co-training",
+      "state_code": "CO",
+      "state": "Colorado",
+      "citation": "Colorado Revised Statutes 8-2-113(3)(a)",
+      "sums_covered": [
+        "training"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "2022-08-10",
+      "in_force": "2022-08-10",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [
+        "Does the sum go down in step with the time you worked?",
+        "Does the sum reach zero two years after the training at the latest?",
+        "Was the training more than the normal on-the-job training or orientation every new nurse gets?",
+        "Is the sum no more than what the training reasonably cost?"
+      ],
+      "plain_words": "A Colorado employer may ask for training costs only when the training goes beyond normal on-the-job training, and the sum must shrink every month and end after two years.",
+      "statute_words": "the training is distinct from normal, on-the-job training, the employer's recovery is limited to the reasonable costs of the training and decreases over the course of the two years subsequent to the training proportionately based on the number of months that have passed",
+      "remedy": null,
+      "source_url": "https://colorado.public.law/statutes/crs_8-2-113",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/colorado"
+    },
+    {
+      "id": "co-agency",
+      "state_code": "CO",
+      "state": "Colorado",
+      "citation": "Colorado Revised Statutes 8-4-125(2.5)",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "other"
+      ],
+      "employers_covered": [
+        "agency"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": null,
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Are you going to work somewhere other than a place this agency sent you to?"
+      ],
+      "plain_words": "A Colorado agency may not charge you when the facility it sent you to hires you. The first 30 days after they first placed you are the exception.",
+      "statute_words": "it is unlawful for the supplemental health-care staffing agency to require the payment of liquidated damages, employment fees, or other compensation to the supplemental health-care staffing agency if the health-care facility hires the health-care worker as a permanent employee",
+      "remedy": "You can sue for your losses and up to $5,000 for each violation. Whoever wins gets their lawyer's fees from the other side.",
+      "source_url": "https://colorado.public.law/statutes/crs_8-4-125",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/colorado"
+    },
+    {
+      "id": "ct-note",
+      "state_code": "CT",
+      "state": "Connecticut",
+      "citation": "Connecticut General Statutes section 31-51r, as amended by Public Acts 26-12 and 26-122",
+      "sums_covered": [
+        "exit-fee",
+        "training",
+        "tuition",
+        "immigration",
+        "other"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "1985-10-01",
+      "in_force": "1985-10-01",
+      "effect": "may not be asked",
+      "conditions": [],
+      "plain_words": "A Connecticut employer may not make you promise, to get the job, to pay a sum if you leave before a set time. The law names training costs. It covers employers of every size for contracts signed from October 1, 2026, and those with 26 workers or more before that. H-1B visa fees and programs agreed with a union are outside it.",
+      "statute_words": "no employer may require, as a condition of employment, any employee or prospective employee to execute an employment promissory note. The execution of an employment promissory note as a condition of employment is against public policy and any such note shall be void.",
+      "remedy": null,
+      "source_url": "https://prdext3.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00012-R00HB-05003-PA.PDF",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/connecticut"
+    },
+    {
+      "id": "ct-advance",
+      "state_code": "CT",
+      "state": "Connecticut",
+      "citation": "Connecticut General Statutes section 31-51r(c)",
+      "sums_covered": [
+        "sign-on",
+        "retention",
+        "relocation"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "1985-10-01",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [
+        "Did they pay you this money up front, before you had earned it?"
+      ],
+      "plain_words": "Connecticut bars most notes that make you pay for leaving, but an employer may still ask back money it advanced to you. The law does not say in so many words that a bonus is an advance.",
+      "statute_words": "Nothing in this section shall prohibit or render void any agreement between an employer and an employee (1) requiring the employee to repay to the employer any sums advanced to such employee",
+      "remedy": null,
+      "source_url": "https://prdext3.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00012-R00HB-05003-PA.PDF",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/connecticut"
+    },
+    {
+      "id": "il-agency",
+      "state_code": "IL",
+      "state": "Illinois",
+      "citation": "225 ILCS 510/14(g)",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "other"
+      ],
+      "employers_covered": [
+        "agency"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": "2022-07-01",
+      "in_force": "2022-07-01",
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Are you going to work somewhere other than a place this agency sent you to?"
+      ],
+      "plain_words": "An Illinois agency may not charge you when a facility hires you for good, if your contract runs 24 months or less. A longer contract may ask for its real damages.",
+      "statute_words": "In any contract on a temporary basis with any nurse, certified nurse aide, or health care facility, a nurse agency is prohibited from requiring the payment of liquidated damages, conversion fees, employment fees, buy-out fees, placement fees, or other compensation if the nurse or certified nurse aide is hired as a permanent employee of a health care facility.",
+      "remedy": null,
+      "source_url": "https://ilga.gov/legislation/ilcs/documents/022505100K14.htm",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/illinois"
+    },
+    {
+      "id": "ia-agency",
+      "state_code": "IA",
+      "state": "Iowa",
+      "citation": "Iowa Code section 135Q.2(3)",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "other"
+      ],
+      "employers_covered": [
+        "agency"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": null,
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Are you going to work somewhere other than a place this agency sent you to?"
+      ],
+      "plain_words": "An Iowa agency may not charge you when the facility it sent you to hires you, and a contract that says so cannot be enforced. A contract of 24 to 36 months at one workplace, for a nurse the agency helped to get a US work permit, is the exception.",
+      "statute_words": "In any contract with an agency worker or health care entity, require payment of liquidated damages, employment fees, or other compensation if the agency worker is subsequently hired as a permanent employee of the health care entity.",
+      "remedy": null,
+      "source_url": "https://www.legis.iowa.gov/docs/code/135Q.pdf",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/iowa"
+    },
+    {
+      "id": "ky-agency",
+      "state_code": "KY",
+      "state": "Kentucky",
+      "citation": "KRS 216.724",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "other"
+      ],
+      "employers_covered": [
+        "agency"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "2023-06-29",
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Are you going to work somewhere other than a place this agency sent you to?"
+      ],
+      "plain_words": "A Kentucky agency may not charge temporary staff whom a hospital or care home hires for good, and may not add a buy-out clause that keeps you from other work. It covers contracts of less than 24 months.",
+      "statute_words": "the payment of liquidated damages, employment fees, or other compensation should the employee be hired as a permanent employee of the assisted living community, long-term care facility, or hospital",
+      "remedy": null,
+      "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=53778",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/kentucky"
+    },
+    {
+      "id": "me-return-pay",
+      "state_code": "ME",
+      "state": "Maine",
+      "citation": "26 M.R.S. section 629",
+      "sums_covered": [
+        "sign-on",
+        "retention"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": null,
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Does your paper call the money a loan, a debt or an advance?"
+      ],
+      "plain_words": "A Maine employer may not make you agree, to get or keep the job, to return part of your pay. A loan, a debt or an advance is the exception, and the law does not say which of these a bonus is.",
+      "statute_words": "having an agreement, oral, written or implied, that a part of such compensation should be returned to the person, firm or corporation for any reason other than for the payment of a loan, debt or advance made to the person",
+      "remedy": null,
+      "source_url": "https://legislature.maine.gov/statutes/26/title26sec629.html",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/maine"
+    },
+    {
+      "id": "mn-orientation",
+      "state_code": "MN",
+      "state": "Minnesota",
+      "citation": "Minnesota Statutes section 181.645",
+      "sums_covered": [
+        "training"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "2002-01-01",
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Was it training to get or keep a license or certificate, and not orientation or training the job required?"
+      ],
+      "plain_words": "A Minnesota employer may not make you pay for orientation, or for training you need to keep your job, unless it is for a license or certificate.",
+      "statute_words": "may not require an employee or prospective employee to pay for expenses incurred in criminal or background checks, credit checks, or orientation.",
+      "remedy": null,
+      "source_url": "https://www.revisor.mn.gov/statutes/cite/181.645",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/minnesota"
+    },
+    {
+      "id": "mn-agency",
+      "state_code": "MN",
+      "state": "Minnesota",
+      "citation": "Minnesota Statutes section 144A.72",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "other"
+      ],
+      "employers_covered": [
+        "agency"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": null,
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Are you going to work somewhere other than a place this agency sent you to?"
+      ],
+      "plain_words": "A Minnesota agency for temporary nurses may not charge you when a facility hires you for good, and may not limit where else you work.",
+      "statute_words": "the supplemental nursing services agency must not, in any contract with any employee or health care facility, require the payment of liquidated damages, employment fees, or other compensation should the employee be hired as a permanent employee of a health care facility.",
+      "remedy": null,
+      "source_url": "https://www.revisor.mn.gov/statutes/cite/144A.72",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/minnesota"
+    },
+    {
+      "id": "mo-agency",
+      "state_code": "MO",
+      "state": "Missouri",
+      "citation": "RSMo section 198.644",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "other"
+      ],
+      "employers_covered": [
+        "agency"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "2022-08-28",
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Are you going to work somewhere other than a place this agency sent you to?"
+      ],
+      "plain_words": "A Missouri agency for temporary staff may not charge you when a facility hires you for good, and may not limit where else you work.",
+      "statute_words": "Refrain in any contract with any health care personnel or health care facility from requiring the payment of liquidated damages, employment fees, or other compensation should the health care personnel be hired as a permanent employee of a health care facility",
+      "remedy": null,
+      "source_url": "https://revisor.mo.gov/main/OneSection.aspx?section=198.644",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/missouri"
+    },
+    {
+      "id": "nj-agency",
+      "state_code": "NJ",
+      "state": "New Jersey",
+      "citation": "N.J.A.C. 13:45B-13.6",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "other"
+      ],
+      "employers_covered": [
+        "agency"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "2005-02-07",
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Does the agency also hold a New Jersey license as an employment agency?"
+      ],
+      "plain_words": "New Jersey lists this among the things a health care staffing firm shall not do. A firm that does it needs a license as an employment agency.",
+      "statute_words": "Charge a fee or a liquidated damage charge to any individual employed by the health care service firm or in connection with employment by the firm.",
+      "remedy": null,
+      "source_url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-45B-13-6",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/new-jersey"
+    },
+    {
+      "id": "ny-fee",
+      "state_code": "NY",
+      "state": "New York",
+      "citation": "New York Labor Law section 1052",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "other"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "2026-12-19",
+      "in_force": "2026-12-19",
+      "effect": "may not be asked",
+      "conditions": [],
+      "plain_words": "A New York employer may not make you promise, to get the job, to pay a sum if you leave before a set time.",
+      "statute_words": "No employer may require, as a condition of employment, any employee or prospective employee to execute an employment promissory note. The execution of an employment promissory note as a condition of employment is unconscionable, against public policy, and unenforceable, and any such note shall be null and void.",
+      "remedy": "If they sue you over it and lose, they pay your lawyer. The state fines them $1,000 to $5,000 for each nurse.",
+      "source_url": "https://www.nysenate.gov/legislation/laws/LAB/1052",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/new-york"
+    },
+    {
+      "id": "ny-school",
+      "state_code": "NY",
+      "state": "New York",
+      "citation": "New York Labor Law section 1052",
+      "sums_covered": [
+        "training",
+        "tuition"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "2026-12-19",
+      "in_force": "2026-12-19",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [
+        "They let you go without misconduct on your side, so nothing may be asked back.",
+        "Does the sum go down in step with the time you worked?",
+        "Did the paper name the amount before you agreed?",
+        "Is the promise to pay it back in a paper of its own, apart from your job contract?",
+        "Did it pay for a degree, license or certificate that other employers value, and not for their own orientation or training?",
+        "Was the course your own choice, and not something the job required?",
+        "Is the amount no more than what the employer paid the school?",
+        "Is the paper free of any term that makes the sum due faster because you leave?"
+      ],
+      "plain_words": "A New York employer may ask back only what it paid for a degree or certificate you can use elsewhere, and only if it meets every one of these points.",
+      "statute_words": "requires the employee to reimburse the employer for the cost of tuition, fees, and required educational materials for a transferable credential that meets all of the following requirements",
+      "remedy": "If they sue you over it and lose, they pay your lawyer. The state fines them $1,000 to $5,000 for each nurse.",
+      "source_url": "https://www.nysenate.gov/legislation/laws/LAB/1052",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/new-york"
+    },
+    {
+      "id": "ny-bonus",
+      "state_code": "NY",
+      "state": "New York",
+      "citation": "New York Labor Law section 1052",
+      "sums_covered": [
+        "sign-on",
+        "retention",
+        "relocation"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "2026-12-19",
+      "in_force": "2026-12-19",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [
+        "They let you go without misconduct on your side, so nothing may be asked back.",
+        "Is the job what they told you it would be?"
+      ],
+      "plain_words": "A New York employer may ask a bonus back when you leave by choice, but not when they let you go without misconduct, or when they told you wrong about the job.",
+      "statute_words": "requires the employee to repay a financial bonus, relocation assistance, or other non-educational incentive [...] unless the employee was terminated for any reason other than misconduct or the duties or requirements of the job were misrepresented to the employee.",
+      "remedy": null,
+      "source_url": "https://www.nysenate.gov/legislation/laws/LAB/1052",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/new-york"
+    },
+    {
+      "id": "ny-agency",
+      "state_code": "NY",
+      "state": "New York",
+      "citation": "New York Public Health Law section 2999-jj",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "other"
+      ],
+      "employers_covered": [
+        "agency"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": null,
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Are you going to work somewhere other than a place this agency sent you to?"
+      ],
+      "plain_words": "A New York agency for temporary staff may not charge you when a facility hires you for good, and may not limit where else you work.",
+      "statute_words": "Shall not require the payment of liquidated damages, employment fees, or other compensation should the health care personnel be hired as a permanent employee of a health care entity in any contract with any health care personnel or health care entity or otherwise.",
+      "remedy": null,
+      "source_url": "https://newyork.public.law/laws/n.y._public_health_law_section_2999-jj",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/new-york"
+    },
+    {
+      "id": "ok-training",
+      "state_code": "OK",
+      "state": "Oklahoma",
+      "citation": "Oklahoma Administrative Code 380:30-1-12",
+      "sums_covered": [
+        "training"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "1997-07-13",
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Was the training given by an outside school, and not by your employer or at your workplace?"
+      ],
+      "plain_words": "An Oklahoma employer may not charge you for training it requires and gives itself. Outside training for a license you can take to another job is yours to pay.",
+      "statute_words": "If an employer requires an employee to undergo training and/or attend classes prior to employment or concurrent with job duties, and such training is provided by the employer or is held at the place of employment, the employer cannot charge the employee for the cost of the training",
+      "remedy": null,
+      "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-380-30-1-12",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/oklahoma"
+    },
+    {
+      "id": "va-allows",
+      "state_code": "VA",
+      "state": "Virginia",
+      "citation": "Virginia Code section 40.1-28.7:8(I)(1)",
+      "sums_covered": [
+        "sign-on",
+        "retention",
+        "relocation",
+        "training",
+        "tuition",
+        "immigration"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "2026-07-01",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [
+        "Have you worked there for less than five years?"
+      ],
+      "plain_words": "Virginia lets an employer ask a nurse with less than five years there to pay back a bonus, moving costs, or recruiting and training costs, in full or in part.",
+      "statute_words": "require repayment for all or a prorated portion of recruitment-related costs, including relocation expenses, signing or retention bonuses [...] as well as recruiting, education, or training expenses from a departing health care professional who has been employed for fewer than five years, and such provisions shall be valid and enforceable by law",
+      "remedy": null,
+      "source_url": "https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.7:8/",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/virginia"
+    },
+    {
+      "id": "wa-from-2027-06-30",
+      "state_code": "WA",
+      "state": "Washington",
+      "citation": "Washington Laws of 2026, chapter 149, amending RCW 49.62",
+      "sums_covered": [],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "2027-06-30",
+      "effect": "begins later",
+      "conditions": [],
+      "plain_words": "From June 30, 2027, Washington treats a term that makes you pay money back because you take other work as a ban on competing, and such bans are void whenever they were signed. School costs may still be asked back in the first 18 months, in step with the time left.",
+      "statute_words": "requires, or otherwise effectuates that an individual return, repay, or forfeit any right, benefit, or compensation, as a consequence of the individual engaging in a lawful profession, trade, or business of any kind",
+      "remedy": null,
+      "source_url": null,
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/washington"
+    },
+    {
+      "id": "wy-costs",
+      "state_code": "WY",
+      "state": "Wyoming",
+      "citation": "Wyoming Statutes 1-23-108(a)(iii)",
+      "sums_covered": [
+        "relocation",
+        "training",
+        "tuition"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "2025-07-01",
+      "in_force": "2025-07-01",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [
+        "Is the share they ask no more than 66% after two years and 33% after three?"
+      ],
+      "plain_words": "A Wyoming employer may ask back what it spent on moving, educating and training you: all of it in your first two years, 66% in the third, 33% in the fourth and nothing after that.",
+      "statute_words": "Recovery of not more than one hundred percent (100%) of the expense for an employee who has served an employer for a period of less than two (2) years",
+      "remedy": null,
+      "source_url": "https://wyoleg.gov/2025/Enroll/SF0107.pdf",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/wyoming"
+    }
+  ],
+  "cases": [
+    {
+      "id": "parkland",
+      "state_code": "TX",
+      "nurses": "A new graduate nurse in Dallas",
+      "asked_for": "$20,000",
+      "year": "2025",
+      "what_happened": "She left Parkland Hospital's residency program after about two of three years. An appeals court first took her side, then changed its decision and let the hospital collect.",
+      "now": "The Texas Supreme Court hears her case on February 9, 2027.",
+      "citation": "Garcia v. Dallas County Hospital District, Texas Supreme Court no. 25-1077"
+    },
+    {
+      "id": "sentosa",
+      "state_code": "NY",
+      "nurses": "Nurses from the Philippines in New York care homes",
+      "asked_for": "$25,000",
+      "year": "2019",
+      "what_happened": "The court called the fee a penalty that could not be enforced. The company had tied it to three years of work.",
+      "now": "In 2022 the case was settled for $3,211,305. Its forced-labor findings were withdrawn as part of the deal.",
+      "citation": "Paguirigan v. Prompt Nursing Employment Agency, E.D.N.Y. no. 17-cv-1302"
+    },
+    {
+      "id": "acs",
+      "state_code": "NY",
+      "nurses": "Nurses from abroad with Advanced Care Staffing",
+      "asked_for": "$20,000 or more",
+      "year": "2025",
+      "what_happened": "New York's attorney general had the agency pay $663,669 to nurses and drop what it said others owed.",
+      "now": "It may now ask back only what it can prove it spent, up to $5,000, and less as you work.",
+      "citation": "New York Attorney General, Assurance no. 25-025"
+    },
+    {
+      "id": "carousel",
+      "state_code": "OH",
+      "nurses": "Nurses from abroad with Health Carousel",
+      "asked_for": "$20,000",
+      "year": "2025",
+      "what_happened": "The agency settled for $6,050,000 without a ruling on who was right.",
+      "now": "It may ask only for its actual costs instead of a fixed sum.",
+      "citation": "Carmen v. Health Carousel, S.D. Ohio no. 1:20-cv-313"
+    },
+    {
+      "id": "united-staffing",
+      "state_code": "NY",
+      "nurses": "Nurses from the Philippines with United Staffing Registry",
+      "asked_for": "$15 for each hour not worked",
+      "year": "2023",
+      "what_happened": "The court held that the fee, up to $90,000, could not be enforced and stopped the agency from asking for it.",
+      "now": null,
+      "citation": "Magtoles v. United Staffing Registry, E.D.N.Y. no. 21-cv-1850"
+    },
+    {
+      "id": "hca",
+      "state_code": "CO",
+      "nurses": "New graduates in HCA's StaRN program",
+      "asked_for": "Up to $10,000",
+      "year": "2025",
+      "what_happened": "California, Colorado and Nevada settled with the hospital chain over training debts for leaving within two years.",
+      "now": "Colorado's judgment makes those debts void there and pays nurses $424,408.",
+      "citation": "Colorado Attorney General, consent judgment of July 24, 2025"
+    }
+  ]
+}
