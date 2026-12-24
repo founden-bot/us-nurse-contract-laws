@@ -2,7 +2,7 @@
 
 Many nurses sign a paper that makes them pay if they leave early: a sign-on bonus to return, a training repayment agreement (a "TRAP", or stay-or-pay contract), or an agency's fee for leaving. This table holds the state and federal rules on such sums that we could read in the law's own text, with that text, the contracts each one covers, 9 court cases and settlements of nurses who were asked to pay, and what 40 employers' own contracts ask.
 
-26 rules, 15 states and the federal government, read on 2026-12-24.
+31 rules, 18 states and the federal government, read on 2026-12-24.
 
 | State | In short |
 |---|---|
@@ -15,9 +15,12 @@ Many nurses sign a paper that makes them pay if they leave early: a sign-on bonu
 | [Maine](https://nursingjobs.now/breaking-a-nursing-contract/maine) | An employer may not make you agree to return part of your pay, unless it was a loan, a debt or an advance. |
 | [Minnesota](https://nursingjobs.now/breaking-a-nursing-contract/minnesota) | Employers must pay for orientation and required training. Agencies may not charge you when a facility hires you. |
 | [Missouri](https://nursingjobs.now/breaking-a-nursing-contract/missouri) | Agencies may not charge temporary staff whom a facility hires. |
+| [Nebraska](https://nursingjobs.now/breaking-a-nursing-contract/nebraska) | From July 1, 2027, agencies may not charge you when a facility hires you. |
 | [New Jersey](https://nursingjobs.now/breaking-a-nursing-contract/new-jersey) | Staffing firms may not charge a nurse they employ a fee or liquidated damages without an extra license. |
 | [New York](https://nursingjobs.now/breaking-a-nursing-contract/new-york) | For contracts signed from December 19, 2026: no fee for leaving. A bonus may be asked back when you leave by choice. |
 | [Oklahoma](https://nursingjobs.now/breaking-a-nursing-contract/oklahoma) | An employer may not charge you for training it requires and gives itself. |
+| [Pennsylvania](https://nursingjobs.now/breaking-a-nursing-contract/pennsylvania) | A staffing agency may not limit where else you work. |
+| [Tennessee](https://nursingjobs.now/breaking-a-nursing-contract/tennessee) | Agencies may not charge you when a facility hires you, and a clause that does is void. |
 | [Virginia](https://nursingjobs.now/breaking-a-nursing-contract/virginia) | Employers may ask bonuses, moving costs and training costs back in your first five years. |
 | [Washington](https://nursingjobs.now/breaking-a-nursing-contract/washington) | From June 30, 2027, terms that make you pay money back because you take other work are void. |
 | [Wyoming](https://nursingjobs.now/breaking-a-nursing-contract/wyoming) | Moving and training costs: all of it in your first two years, 66% in the third, 33% in the fourth, then nothing. |
