@@ -126,7 +126,7 @@
       "in_force": "2027-01-01",
       "effect": "may be asked only if every condition is met",
       "conditions": [
-        "They let you go without misconduct on your side, so nothing may be asked back.",
+        "Did you quit, or were you fired for misconduct?",
         "Does the sum go down in step with the time you worked?",
         "Is the time you must stay two years or less?",
         "Is the sum free of interest?",
@@ -134,7 +134,7 @@
         "Did they tell you that you could ask a lawyer, and give you five business days or more before you signed?",
         "Could you choose to get the bonus at the end instead, with nothing to pay back?"
       ],
-      "plain_words": "A California employer may ask a bonus back only if it meets every one of these points. A bonus paid from a government grant follows the grant's own terms.",
+      "plain_words": "A California employer may ask a bonus back only if every condition the law sets is met. A bonus paid from a government grant follows the grant's own terms.",
       "statute_words": "Any repayment obligation for early separation from employment is not subject to interest accrual and is prorated based on the remaining term of any retention period, which shall not exceed two years from the receipt of payment.",
       "remedy": "A court can award your losses or $5,000, whichever is more, and your lawyer's fees.",
       "source_url": "https://california.public.law/codes/business_and_professions_code_section_16608",
@@ -155,7 +155,7 @@
       "in_force": "2027-01-01",
       "effect": "may be asked only if every condition is met",
       "conditions": [
-        "They let you go without misconduct on your side, so nothing may be asked back.",
+        "Did you quit, or were you fired for misconduct?",
         "Does the sum go down in step with the time you worked?",
         "Did the paper name the amount before you agreed?",
         "Is the promise to pay it back in a paper of its own, apart from your job contract?",
@@ -163,7 +163,7 @@
         "Is the amount no more than what the employer paid the school?",
         "Is the paper free of any term that makes the sum due faster because you leave?"
       ],
-      "plain_words": "A California employer may ask school costs back only for a degree your job did not require, and only if it meets every one of these points. A government loan repayment program follows its own terms.",
+      "plain_words": "A California employer may ask school costs back only for a degree your job did not require, and only if every condition the law sets is met. A government loan repayment program follows its own terms.",
       "statute_words": "The contract provides for a prorated repayment amount during any required employment period that is proportional to the total repayment amount and the length of the required employment period",
       "remedy": "A court can award your losses or $5,000, whichever is more, and your lawyer's fees.",
       "source_url": "https://california.public.law/codes/business_and_professions_code_section_16608",
@@ -527,7 +527,7 @@
       "in_force": "2026-12-19",
       "effect": "may be asked only if every condition is met",
       "conditions": [
-        "They let you go without misconduct on your side, so nothing may be asked back.",
+        "Did you quit, or were you fired for misconduct?",
         "Does the sum go down in step with the time you worked?",
         "Did the paper name the amount before you agreed?",
         "Is the promise to pay it back in a paper of its own, apart from your job contract?",
@@ -536,7 +536,7 @@
         "Is the amount no more than what the employer paid the school?",
         "Is the paper free of any term that makes the sum due faster because you leave?"
       ],
-      "plain_words": "A New York employer may ask back only what it paid for a degree or certificate you can use elsewhere, and only if it meets every one of these points.",
+      "plain_words": "A New York employer may ask back only what it paid for a degree or certificate you can use elsewhere, and only if every condition the law sets is met.",
       "statute_words": "requires the employee to reimburse the employer for the cost of tuition, fees, and required educational materials for a transferable credential that meets all of the following requirements",
       "remedy": "If they sue you over it and lose, they pay your lawyer. The state fines them $1,000 to $5,000 for each nurse.",
       "source_url": "https://www.nysenate.gov/legislation/laws/LAB/1052",
@@ -559,7 +559,7 @@
       "in_force": "2026-12-19",
       "effect": "may be asked only if every condition is met",
       "conditions": [
-        "They let you go without misconduct on your side, so nothing may be asked back.",
+        "Did you quit, or were you fired for misconduct?",
         "Is the job what they told you it would be?"
       ],
       "plain_words": "A New York employer may ask a bonus back when you leave by choice, but not when they let you go without misconduct, or when they told you wrong about the job.",
@@ -705,6 +705,16 @@
       "citation": "Garcia v. Dallas County Hospital District, Texas Supreme Court no. 25-1077"
     },
     {
+      "id": "nch",
+      "state_code": "FL",
+      "nurses": "Nurses in a hospital fellowship in Naples, Florida",
+      "asked_for": "$5,000",
+      "year": "2026",
+      "what_happened": "A nurse left NCH's emergency department after eleven months of two years, and the hospital took part of the fee from the last paycheck. A federal court ruled for the hospital: the nurses knew of the fee when they signed, and the paycheck did not break the minimum wage law.",
+      "now": "It is one court's ruling on Florida's consumer law and federal wage law. It did not decide whether such a fee is a penalty.",
+      "citation": "McFalls v. NCH Healthcare System, M.D. Fla. no. 2:23-cv-572, order of May 28, 2026"
+    },
+    {
       "id": "sentosa",
       "state_code": "NY",
       "nurses": "Nurses from the Philippines in New York care homes",
@@ -753,6 +763,26 @@
       "what_happened": "California, Colorado and Nevada settled with the hospital chain over training debts for leaving within two years.",
       "now": "Colorado's judgment makes those debts void there and pays nurses $424,408.",
       "citation": "Colorado Attorney General, consent judgment of July 24, 2025"
+    },
+    {
+      "id": "medpro",
+      "state_code": "VA",
+      "nurses": "Nurses from abroad with MedPro",
+      "asked_for": "$34,456 to $70,738",
+      "year": "2026",
+      "what_happened": "Nurses sued the company that owns the agency. Their complaint lists three cases of 2026 where leaving early came to these sums: $23,001 to $26,667 of the agency's costs, and the rest interest, lawyers and arbitration.",
+      "now": "The case is open. These are the nurses' claims, not a court's finding.",
+      "citation": "Francisco v. Harren Equity Partners, W.D. Va. no. 3:26-cv-101, complaint of September 29, 2026"
+    },
+    {
+      "id": "albany-med",
+      "state_code": "NY",
+      "nurses": "Nurses from abroad at Albany Med",
+      "asked_for": "$10,000 to $20,000",
+      "year": "2022",
+      "what_happened": "The hospital's contract asked for it when a nurse quit or was fired for cause in the first three years. New York's attorney general concluded that this broke the law on forced labor.",
+      "now": "The hospital paid $24,255 for nurses who had paid the fee.",
+      "citation": "New York Attorney General, Assurance no. 22-058"
     }
   ]
 }
