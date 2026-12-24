@@ -171,6 +171,27 @@
       "page": "https://nursingjobs.now/breaking-a-nursing-contract/california"
     },
     {
+      "id": "ca-housing",
+      "state_code": "CA",
+      "state": "California",
+      "citation": "California Business and Professions Code section 16608",
+      "sums_covered": [
+        "housing"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "2027-01-01",
+      "in_force": "2027-01-01",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [],
+      "plain_words": "California's ban on fees for leaving does not cover the lease of a home, so the housing agreement you signed decides.",
+      "statute_words": "This section does not apply to any of the following: [...] A contract related to the lease, financing, or purchase of residential property",
+      "remedy": null,
+      "source_url": "https://california.public.law/codes/business_and_professions_code_section_16608",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/california"
+    },
+    {
       "id": "co-training",
       "state_code": "CO",
       "state": "Colorado",
@@ -205,6 +226,7 @@
         "exit-fee",
         "immigration",
         "training",
+        "housing",
         "other"
       ],
       "employers_covered": [
@@ -283,6 +305,7 @@
         "exit-fee",
         "immigration",
         "training",
+        "housing",
         "other"
       ],
       "employers_covered": [
@@ -311,6 +334,7 @@
         "exit-fee",
         "immigration",
         "training",
+        "housing",
         "other"
       ],
       "employers_covered": [
@@ -339,6 +363,7 @@
         "exit-fee",
         "immigration",
         "training",
+        "housing",
         "other"
       ],
       "employers_covered": [
@@ -414,6 +439,7 @@
         "exit-fee",
         "immigration",
         "training",
+        "housing",
         "other"
       ],
       "employers_covered": [
@@ -442,6 +468,7 @@
         "exit-fee",
         "immigration",
         "training",
+        "housing",
         "other"
       ],
       "employers_covered": [
@@ -460,6 +487,25 @@
       "source_url": "https://revisor.mo.gov/main/OneSection.aspx?section=198.644",
       "read_on": "2026-12-24",
       "page": "https://nursingjobs.now/breaking-a-nursing-contract/missouri"
+    },
+    {
+      "id": "ne-from-2027-07-01",
+      "state_code": "NE",
+      "state": "Nebraska",
+      "citation": "Nebraska Revised Statutes 48-4105 (LB 921 of 2026)",
+      "sums_covered": [],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "2027-07-01",
+      "effect": "begins later",
+      "conditions": [],
+      "plain_words": "From July 1, 2027, a Nebraska staffing agency may not charge you when the facility it sent you to hires you, and may not limit where else you work. A clause that does is void. A nurse the agency helped to get a US work permit, on a first contract of two years or more at one workplace, is the exception.",
+      "statute_words": "In any contract with a worker or a health care entity, require payment of liquidated damages, employment fees, or other compensation if the worker is subsequently hired as a permanent employee of the health care entity",
+      "remedy": null,
+      "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=48-4105",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/nebraska"
     },
     {
       "id": "nj-agency",
@@ -482,7 +528,7 @@
       "conditions": [
         "Does the agency also hold a New Jersey license as an employment agency?"
       ],
-      "plain_words": "New Jersey lists this among the things a health care staffing firm shall not do. A firm that does it needs a license as an employment agency.",
+      "plain_words": "A New Jersey staffing firm may not charge a fee or a fixed penalty to a nurse it employs, unless it also has a license as an employment agency.",
       "statute_words": "Charge a fee or a liquidated damage charge to any individual employed by the health care service firm or in connection with employment by the firm.",
       "remedy": null,
       "source_url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-13-45B-13-6",
@@ -578,6 +624,7 @@
         "exit-fee",
         "immigration",
         "training",
+        "housing",
         "other"
       ],
       "employers_covered": [
@@ -594,6 +641,29 @@
       "statute_words": "Shall not require the payment of liquidated damages, employment fees, or other compensation should the health care personnel be hired as a permanent employee of a health care entity in any contract with any health care personnel or health care entity or otherwise.",
       "remedy": null,
       "source_url": "https://newyork.public.law/laws/n.y._public_health_law_section_2999-jj",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/new-york"
+    },
+    {
+      "id": "ny-housing",
+      "state_code": "NY",
+      "state": "New York",
+      "citation": "New York Labor Law section 1052",
+      "sums_covered": [
+        "housing"
+      ],
+      "employers_covered": [],
+      "visas_covered": [],
+      "contracts_signed_from": "2026-12-19",
+      "in_force": "2026-12-19",
+      "effect": "may be asked only if every condition is met",
+      "conditions": [
+        "Did you take their housing freely, and not because the job made you?"
+      ],
+      "plain_words": "New York voids a promise to pay a sum for leaving early, but not one to pay for a home they leased to you, if you took it freely.",
+      "statute_words": "requires the employee to pay the employer for any property the employer has sold or leased to the employee, as long as such sale or lease was voluntary",
+      "remedy": null,
+      "source_url": "https://www.nysenate.gov/legislation/laws/LAB/1052",
       "read_on": "2026-12-24",
       "page": "https://nursingjobs.now/breaking-a-nursing-contract/new-york"
     },
@@ -619,6 +689,64 @@
       "source_url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-380-30-1-12",
       "read_on": "2026-12-24",
       "page": "https://nursingjobs.now/breaking-a-nursing-contract/oklahoma"
+    },
+    {
+      "id": "pa-agency",
+      "state_code": "PA",
+      "state": "Pennsylvania",
+      "citation": "Pennsylvania Health Care Facilities Act, section 803-B(a)(3) (Act 128 of 2022)",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "housing",
+        "other"
+      ],
+      "employers_covered": [
+        "agency"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": null,
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Are you going to work somewhere other than a place this agency sent you to?"
+      ],
+      "plain_words": "A Pennsylvania agency may not limit where else you work. The law does not say in so many words that it may not charge you a fee.",
+      "statute_words": "May not restrict in any manner the employment opportunities of health care personnel.",
+      "remedy": "The state can fine the agency up to $5,000 for each incident.",
+      "source_url": "https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/2022/0/0128..HTM",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/pennsylvania"
+    },
+    {
+      "id": "tn-agency",
+      "state_code": "TN",
+      "state": "Tennessee",
+      "citation": "Tennessee Code section 68-11-2303",
+      "sums_covered": [
+        "exit-fee",
+        "immigration",
+        "training",
+        "housing",
+        "other"
+      ],
+      "employers_covered": [
+        "agency"
+      ],
+      "visas_covered": [],
+      "contracts_signed_from": null,
+      "in_force": "2023-05-11",
+      "effect": "may not be asked in the case the law names",
+      "conditions": [
+        "Are you going to work somewhere other than a place this agency sent you to?"
+      ],
+      "plain_words": "A Tennessee agency may not charge you when a facility hires you for good, and may not use a buy-out or non-compete clause to limit where else you work. Such a clause is void.",
+      "statute_words": "Require the payment of liquidated damages, employment fees, or other compensation in any contract with direct care staff or a healthcare facility, if the direct care staff is hired as a permanent employee of the healthcare facility",
+      "remedy": null,
+      "source_url": "https://law.justia.com/codes/tennessee/title-68/health/chapter-11/part-23/section-68-11-2303/",
+      "read_on": "2026-12-24",
+      "page": "https://nursingjobs.now/breaking-a-nursing-contract/tennessee"
     },
     {
       "id": "va-allows",
@@ -663,7 +791,7 @@
       "plain_words": "From June 30, 2027, Washington treats a term that makes you pay money back because you take other work as a ban on competing, and such bans are void whenever they were signed. School costs may still be asked back in the first 18 months, in step with the time left.",
       "statute_words": "requires, or otherwise effectuates that an individual return, repay, or forfeit any right, benefit, or compensation, as a consequence of the individual engaging in a lawful profession, trade, or business of any kind",
       "remedy": null,
-      "source_url": null,
+      "source_url": "https://lawfilesext.leg.wa.gov",
       "read_on": "2026-12-24",
       "page": "https://nursingjobs.now/breaking-a-nursing-contract/washington"
     },
