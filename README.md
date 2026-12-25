@@ -25,8 +25,6 @@ Many nurses sign a paper that makes them pay if they leave early: a sign-on bonu
 | [Washington](https://nursingjobs.now/breaking-a-nursing-contract/washington) | From June 30, 2027, terms that make you pay money back because you take other work are void. |
 | [Wyoming](https://nursingjobs.now/breaking-a-nursing-contract/wyoming) | Moving and training costs: all of it in your first two years, 66% in the third, 33% in the fourth, then nothing. |
 
-Each state's rules on a page of their own: [California](states/california.md), [Colorado](states/colorado.md), [Connecticut](states/connecticut.md), [Illinois](states/illinois.md), [Iowa](states/iowa.md), [Kentucky](states/kentucky.md), [Maine](states/maine.md), [Minnesota](states/minnesota.md), [Missouri](states/missouri.md), [Nebraska](states/nebraska.md), [New Jersey](states/new-jersey.md), [New York](states/new-york.md), [Oklahoma](states/oklahoma.md), [Pennsylvania](states/pennsylvania.md), [Tennessee](states/tennessee.md), [Virginia](states/virginia.md), [Washington](states/washington.md), [Wyoming](states/wyoming.md).
-
 A state that is not here is one where we found no rule of its own, or none we could confirm in the statute. That is not proof there is none.
 
 ## Files
@@ -39,11 +37,9 @@ A state that is not here is one where we found no rule of its own, or none we co
 
 [What breaking your nursing contract would cost you](https://nursingjobs.now/breaking-a-nursing-contract?utm_source=github&utm_medium=open-data&utm_campaign=nurse-contract-laws) reads a contract and works out the sum on a chosen last day, with the rules in this table beside it. Free, no sign-up.
 
-Reviewing a January 2027 travel RN or LPN offer before you sign? [Verify whether a travel nurse pay package is above market and within FY2027 GSA tax-free stipend limits](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=open-data&utm_campaign=nurse-contract-laws), and generate an anonymized breakdown card to share.
+Comparing two hospital sign-on bonuses before you sign? Use our [2027 Nursing Sign-On Bonus & Clawback Comparison](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=open-data&utm_campaign=nurse-contract-laws) and open [2027 US nursing sign-on bonuses & specialty pay dataset](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027).
 
 Signing a residency or an externship contract? Two daily lists hold the open jobs: [new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs) and [nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships).
-
-Coming from another country? [The US recruiters that sponsor nurses, what each one pays and what it asks](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship), with the nursing jobs that offer a visa.
 
 ## Licence and care
 
