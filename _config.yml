@@ -1,0 +1,9 @@
+title: "Nurse contract laws by state: what you can be made to pay back"
+description: "State and federal laws on sign-on bonuses, training repayment, stay-or-pay and agency exit fees for nurses, in the statutes' own words, with court cases."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /us-nurse-contract-laws
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
