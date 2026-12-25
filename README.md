@@ -37,6 +37,8 @@ A state that is not here is one where we found no rule of its own, or none we co
 
 [What breaking your nursing contract would cost you](https://nursingjobs.now/breaking-a-nursing-contract?utm_source=github&utm_medium=open-data&utm_campaign=nurse-contract-laws) reads a contract and works out the sum on a chosen last day, with the rules in this table beside it. Free, no sign-up.
 
+Signing a residency or an externship contract? Two daily lists hold the open jobs: [new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs) and [nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships).
+
 ## Licence and care
 
 CC BY 4.0. Credit NursingJobs.Now and link to the page above. Laws change and we can miss one: check the statute before you rely on it. This is information, not legal advice. Corrections are welcome as an issue.
