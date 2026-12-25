@@ -41,6 +41,8 @@ A state that is not here is one where we found no rule of its own, or none we co
 
 Signing a residency or an externship contract? Two daily lists hold the open jobs: [new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs) and [nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships).
 
+Coming from another country? [The US recruiters that sponsor nurses, what each one pays and what it asks](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship), with the nursing jobs that offer a visa.
+
 ## Licence and care
 
 CC BY 4.0. Credit NursingJobs.Now and link to the page above. Laws change and we can miss one: check the statute before you rely on it. This is information, not legal advice. Corrections are welcome as an issue.
