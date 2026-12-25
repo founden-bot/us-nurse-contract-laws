@@ -13,7 +13,7 @@ One rule of Virginia law on what an employer or agency may ask from a nurse who 
 
 Virginia lets an employer ask a nurse with less than five years there to pay back a bonus, moving costs, or recruiting and training costs, in full or in part.
 
-The sum can be asked only if the answer to each of these is yes:
+The sum can be asked only if the answer to this is yes:
 
 - Have you worked there for less than five years?
 

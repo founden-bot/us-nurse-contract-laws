@@ -16,7 +16,7 @@ An Illinois agency may not charge you when a facility hires you for good, if you
 - **About:** a fee for leaving, visa and immigration costs, training costs, housing and any other sum.
 - **For contracts signed from** July 1, 2022.
 
-The sum can be asked only if the answer to each of these is yes:
+This rule does not protect you when the answer to this is yes:
 
 - Are you going to work somewhere other than a place this agency sent you to?
 

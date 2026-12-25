@@ -16,7 +16,7 @@ A general hospital in California must pay for the training it gives or requires 
 - **About:** training costs.
 - **If they break it:** A nurse who wins in court also gets their lawyer's fees.
 
-The sum can be asked only if the answer to each of these is yes:
+The sum can be asked only if the answer to this is yes:
 
 - Was the training fully your own choice, and not an orientation, a residency or a course the hospital gave or required?
 

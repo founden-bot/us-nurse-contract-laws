@@ -15,7 +15,7 @@ A Wyoming employer may ask back what it spent on moving, educating and training 
 
 - **For contracts signed from** July 1, 2025.
 
-The sum can be asked only if the answer to each of these is yes:
+The sum can be asked only if the answer to this is yes:
 
 - Is the share they ask no more than 66% after two years and 33% after three?
 

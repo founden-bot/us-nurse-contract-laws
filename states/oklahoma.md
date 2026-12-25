@@ -13,7 +13,7 @@ One rule of Oklahoma law on what an employer or agency may ask from a nurse who 
 
 An Oklahoma employer may not charge you for training it requires and gives itself. Outside training for a license you can take to another job is yours to pay.
 
-The sum can be asked only if the answer to each of these is yes:
+This rule does not protect you when the answer to this is yes:
 
 - Was the training given by an outside school, and not by your employer or at your workplace?
 

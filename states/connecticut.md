@@ -24,7 +24,7 @@ A Connecticut employer may not make you promise, to get the job, to pay a sum if
 
 Connecticut bars most notes that make you pay for leaving, but an employer may still ask back money it advanced to you. The law does not say in so many words that a bonus is an advance.
 
-The sum can be asked only if the answer to each of these is yes:
+The sum can be asked only if the answer to this is yes:
 
 - Did they pay you this money up front, before you had earned it?
 

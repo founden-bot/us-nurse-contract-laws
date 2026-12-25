@@ -13,7 +13,7 @@ description: "Minnesota law on sign-on bonuses, training repayment (TRAP, stay-o
 
 A Minnesota employer may not make you pay for orientation, or for training you need to keep your job, unless it is for a license or certificate.
 
-The sum can be asked only if the answer to each of these is yes:
+This rule does not protect you when the answer to this is yes:
 
 - Was it training to get or keep a license or certificate, and not orientation or training the job required?
 
@@ -27,7 +27,7 @@ A Minnesota agency for temporary nurses may not charge you when a facility hires
 
 - **About:** a fee for leaving, visa and immigration costs, training costs, housing and any other sum.
 
-The sum can be asked only if the answer to each of these is yes:
+This rule does not protect you when the answer to this is yes:
 
 - Are you going to work somewhere other than a place this agency sent you to?
 

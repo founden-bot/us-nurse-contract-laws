@@ -64,7 +64,7 @@ A New York agency for temporary staff may not charge you when a facility hires y
 
 - **About:** a fee for leaving, visa and immigration costs, training costs, housing and any other sum.
 
-The sum can be asked only if the answer to each of these is yes:
+This rule does not protect you when the answer to this is yes:
 
 - Are you going to work somewhere other than a place this agency sent you to?
 
@@ -78,7 +78,7 @@ New York voids a promise to pay a sum for leaving early, but not one to pay for 
 
 - **For contracts signed from** December 19, 2026.
 
-The sum can be asked only if the answer to each of these is yes:
+The sum can be asked only if the answer to this is yes:
 
 - Did you take their housing freely, and not because the job made you?
 

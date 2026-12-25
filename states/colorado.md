@@ -33,7 +33,7 @@ A Colorado agency may not charge you when the facility it sent you to hires you.
 - **About:** a fee for leaving, visa and immigration costs, training costs, housing and any other sum.
 - **If they break it:** You can sue for your losses and up to $5,000 for each violation. Whoever wins gets their lawyer's fees from the other side.
 
-The sum can be asked only if the answer to each of these is yes:
+This rule does not protect you when the answer to this is yes:
 
 - Are you going to work somewhere other than a place this agency sent you to?
 
@@ -48,7 +48,7 @@ The sum can be asked only if the answer to each of these is yes:
 
 ## Nurses in Colorado who were asked to pay
 
-- **New graduates in HCA's StaRN program, 2025, asked for Up to $10,000.** California, Colorado and Nevada settled with the hospital chain over training debts for leaving within two years. Colorado's judgment makes those debts void there and pays nurses $424,408. (Colorado Attorney General, consent judgment of July 24, 2025)
+- **New graduates in HCA's StaRN program, 2025, asked for up to $10,000.** California, Colorado and Nevada settled with the hospital chain over training debts for leaving within two years. Colorado's judgment makes those debts void there and pays nurses $424,408. (Colorado Attorney General, consent judgment of July 24, 2025)
 
 ## What contracts in Colorado ask
 

@@ -13,7 +13,7 @@ One rule of Maine law on what an employer or agency may ask from a nurse who lea
 
 A Maine employer may not make you agree, to get or keep the job, to return part of your pay. A loan, a debt or an advance is the exception, and the law does not say which of these a bonus is.
 
-The sum can be asked only if the answer to each of these is yes:
+This rule does not protect you when the answer to this is yes:
 
 - Does your paper call the money a loan, a debt or an advance?
 

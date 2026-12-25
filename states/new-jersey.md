@@ -15,7 +15,7 @@ A New Jersey staffing firm may not charge a fee or a fixed penalty to a nurse it
 
 - **About:** a fee for leaving, visa and immigration costs, training costs and any other sum.
 
-The sum can be asked only if the answer to each of these is yes:
+This rule does not protect you when the answer to this is yes:
 
 - Does the agency also hold a New Jersey license as an employment agency?
 

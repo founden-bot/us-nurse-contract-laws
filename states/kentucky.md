@@ -15,7 +15,7 @@ A Kentucky agency may not charge temporary staff whom a hospital or care home hi
 
 - **About:** a fee for leaving, visa and immigration costs, training costs, housing and any other sum.
 
-The sum can be asked only if the answer to each of these is yes:
+This rule does not protect you when the answer to this is yes:
 
 - Are you going to work somewhere other than a place this agency sent you to?
 

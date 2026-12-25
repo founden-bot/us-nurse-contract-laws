@@ -16,7 +16,7 @@ A Pennsylvania agency may not limit where else you work. The law does not say in
 - **About:** a fee for leaving, visa and immigration costs, training costs, housing and any other sum.
 - **If they break it:** The state can fine the agency up to $5,000 for each incident.
 
-The sum can be asked only if the answer to each of these is yes:
+This rule does not protect you when the answer to this is yes:
 
 - Are you going to work somewhere other than a place this agency sent you to?
 
