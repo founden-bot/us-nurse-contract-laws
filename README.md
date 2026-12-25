@@ -39,6 +39,8 @@ A state that is not here is one where we found no rule of its own, or none we co
 
 [What breaking your nursing contract would cost you](https://nursingjobs.now/breaking-a-nursing-contract?utm_source=github&utm_medium=open-data&utm_campaign=nurse-contract-laws) reads a contract and works out the sum on a chosen last day, with the rules in this table beside it. Free, no sign-up.
 
+Reviewing a January 2027 travel RN or LPN offer before you sign? [Verify whether a travel nurse pay package is above market and within FY2027 GSA tax-free stipend limits](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=open-data&utm_campaign=nurse-contract-laws), and generate an anonymized breakdown card to share.
+
 Signing a residency or an externship contract? Two daily lists hold the open jobs: [new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs) and [nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships).
 
 Coming from another country? [The US recruiters that sponsor nurses, what each one pays and what it asks](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship), with the nursing jobs that offer a visa.
