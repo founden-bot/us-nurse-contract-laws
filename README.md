@@ -25,6 +25,8 @@ Many nurses sign a paper that makes them pay if they leave early: a sign-on bonu
 | [Washington](https://nursingjobs.now/breaking-a-nursing-contract/washington) | From June 30, 2027, terms that make you pay money back because you take other work are void. |
 | [Wyoming](https://nursingjobs.now/breaking-a-nursing-contract/wyoming) | Moving and training costs: all of it in your first two years, 66% in the third, 33% in the fourth, then nothing. |
 
+Each state's rules on a page of their own: [California](states/california.md), [Colorado](states/colorado.md), [Connecticut](states/connecticut.md), [Illinois](states/illinois.md), [Iowa](states/iowa.md), [Kentucky](states/kentucky.md), [Maine](states/maine.md), [Minnesota](states/minnesota.md), [Missouri](states/missouri.md), [Nebraska](states/nebraska.md), [New Jersey](states/new-jersey.md), [New York](states/new-york.md), [Oklahoma](states/oklahoma.md), [Pennsylvania](states/pennsylvania.md), [Tennessee](states/tennessee.md), [Virginia](states/virginia.md), [Washington](states/washington.md), [Wyoming](states/wyoming.md).
+
 A state that is not here is one where we found no rule of its own, or none we could confirm in the statute. That is not proof there is none.
 
 ## Files
